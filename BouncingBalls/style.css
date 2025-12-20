@@ -1,0 +1,31 @@
+body {
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color: cornflowerblue;
+    font-size: clamp(24px, 5vw, 45px);
+}
+
+p {
+    color: rgb(163, 68, 68);
+    font-size: clamp(14px, 3vw, 18px);
+}
+
+#canvas {
+    position: relative;
+    background-color: lemonchiffon;
+    margin: 1em auto;
+    width: 90vw;
+    max-width: 800px;
+    height: 60vh;
+    max-height: 600px;
+    overflow: hidden;
+}
+
+.ball {
+    position: absolute;
+    border-radius: 50%;
+}
